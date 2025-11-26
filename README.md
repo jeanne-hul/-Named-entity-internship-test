@@ -9,4 +9,4 @@ This repository contain:
                  `model_training.py`
 - `requirements.txt` - all libraries used in the solution
 
-> **Important:** The model weights (`model_weights`) and `requirements.txt` are available on https://drive.google.com/drive/folders/1BWtosPsH1x_jKQr__5-iGrx-4CA6-3cy?usp=sharing
+> **Important:** The model weights (`model_weights`) and `requirements.txt` are available on https://drive.google.com/drive/folders/11PzbipAOJSMzFuWkhfA50n6TM96v_RIv?usp=sharing
